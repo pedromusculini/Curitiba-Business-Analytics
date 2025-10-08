@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0631372adc81183b586d780f2b864a8c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0631372adc81183b586d780f2b864a8c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0631372adc81183b586d780f2b864a8c = L.map(
+                "map_0631372adc81183b586d780f2b864a8c",
+                {
+                    center: [-25.4395, -49.2767],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9c94b9e3d02f3104432a17ef37332723 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9c94b9e3d02f3104432a17ef37332723.addTo(map_0631372adc81183b586d780f2b864a8c);
+        
+    
+            var circle_marker_61cea056fc3ab14b3ecba28646853e7c = L.circleMarker(
+                [-25.4395, -49.2767],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.0, "stroke": true, "weight": 3}
+            ).addTo(map_0631372adc81183b586d780f2b864a8c);
+        
+    
+        var popup_64bd2556644f66abaed5fd96fb9916a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d8f790d9965f7831057b4b114a3f589 = $(`<div id="html_3d8f790d9965f7831057b4b114a3f589" style="width: 100.0%; height: 100.0%;">Batel: 150 PMEs femininas</div>`)[0];
+                popup_64bd2556644f66abaed5fd96fb9916a5.setContent(html_3d8f790d9965f7831057b4b114a3f589);
+            
+        
+
+        circle_marker_61cea056fc3ab14b3ecba28646853e7c.bindPopup(popup_64bd2556644f66abaed5fd96fb9916a5)
+        ;
+
+        
+    
+    
+            var circle_marker_c152a152027be187a2fd366fd9c85546 = L.circleMarker(
+                [-25.4284, -49.2677],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 3}
+            ).addTo(map_0631372adc81183b586d780f2b864a8c);
+        
+    
+        var popup_b91abd7b6cd754e1c94038c4bb95778f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_492018a09883c13a16488212fbf99c01 = $(`<div id="html_492018a09883c13a16488212fbf99c01" style="width: 100.0%; height: 100.0%;">Centro: 200 PMEs femininas</div>`)[0];
+                popup_b91abd7b6cd754e1c94038c4bb95778f.setContent(html_492018a09883c13a16488212fbf99c01);
+            
+        
+
+        circle_marker_c152a152027be187a2fd366fd9c85546.bindPopup(popup_b91abd7b6cd754e1c94038c4bb95778f)
+        ;
+
+        
+    
+    
+            var circle_marker_8b9f4896b983aa36dba1646798187f40 = L.circleMarker(
+                [-25.4315, -49.2927],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.0, "stroke": true, "weight": 3}
+            ).addTo(map_0631372adc81183b586d780f2b864a8c);
+        
+    
+        var popup_fec7b222908df069f3cc3d09552e791c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_75e447056b6634aa34ba711ae7e7d8c8 = $(`<div id="html_75e447056b6634aa34ba711ae7e7d8c8" style="width: 100.0%; height: 100.0%;">Bigorrilho: 120 PMEs femininas</div>`)[0];
+                popup_fec7b222908df069f3cc3d09552e791c.setContent(html_75e447056b6634aa34ba711ae7e7d8c8);
+            
+        
+
+        circle_marker_8b9f4896b983aa36dba1646798187f40.bindPopup(popup_fec7b222908df069f3cc3d09552e791c)
+        ;
+
+        
+    
+    
+            var circle_marker_97ab2b71b78a72dc42860dac11795cb5 = L.circleMarker(
+                [-25.4485, -49.2687],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_0631372adc81183b586d780f2b864a8c);
+        
+    
+        var popup_74510d18f12f76a26e4263f6f97a4ddc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e45a5d14bb6a4df87e6859cbed5b18d7 = $(`<div id="html_e45a5d14bb6a4df87e6859cbed5b18d7" style="width: 100.0%; height: 100.0%;">Juvevê: 100 PMEs femininas</div>`)[0];
+                popup_74510d18f12f76a26e4263f6f97a4ddc.setContent(html_e45a5d14bb6a4df87e6859cbed5b18d7);
+            
+        
+
+        circle_marker_97ab2b71b78a72dc42860dac11795cb5.bindPopup(popup_74510d18f12f76a26e4263f6f97a4ddc)
+        ;
+
+        
+    
+    
+            var circle_marker_d5bd1868cfa7985832cb64070e00e70e = L.circleMarker(
+                [-25.4515, -49.2857],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18.0, "stroke": true, "weight": 3}
+            ).addTo(map_0631372adc81183b586d780f2b864a8c);
+        
+    
+        var popup_65e8793ceaa20a80dc4325a7db905322 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c69453e901287268a2e1391b0dd19d07 = $(`<div id="html_c69453e901287268a2e1391b0dd19d07" style="width: 100.0%; height: 100.0%;">Água Verde: 180 PMEs femininas</div>`)[0];
+                popup_65e8793ceaa20a80dc4325a7db905322.setContent(html_c69453e901287268a2e1391b0dd19d07);
+            
+        
+
+        circle_marker_d5bd1868cfa7985832cb64070e00e70e.bindPopup(popup_65e8793ceaa20a80dc4325a7db905322)
+        ;
+
+        
+    
+    
+            var circle_marker_45425efbe8531c9765a4f142cc4def5f = L.circleMarker(
+                [-25.4435, -49.2627],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 3}
+            ).addTo(map_0631372adc81183b586d780f2b864a8c);
+        
+    
+        var popup_2fbf8452602fc1db96903d3c951a6626 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd382dabcbcdbdad987c4cc1624d3974 = $(`<div id="html_dd382dabcbcdbdad987c4cc1624d3974" style="width: 100.0%; height: 100.0%;">Rebouças: 90 PMEs femininas</div>`)[0];
+                popup_2fbf8452602fc1db96903d3c951a6626.setContent(html_dd382dabcbcdbdad987c4cc1624d3974);
+            
+        
+
+        circle_marker_45425efbe8531c9765a4f142cc4def5f.bindPopup(popup_2fbf8452602fc1db96903d3c951a6626)
+        ;
+
+        
+    
+    
+            var circle_marker_bb84987c5b734a8ec319690bfe69673f = L.circleMarker(
+                [-25.4545, -49.2557],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(map_0631372adc81183b586d780f2b864a8c);
+        
+    
+        var popup_5eb91be5cc9de0f48cee713b45a65d87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb14a27ae945198fc47dd86b57b8b23b = $(`<div id="html_bb14a27ae945198fc47dd86b57b8b23b" style="width: 100.0%; height: 100.0%;">Alto da XV: 110 PMEs femininas</div>`)[0];
+                popup_5eb91be5cc9de0f48cee713b45a65d87.setContent(html_bb14a27ae945198fc47dd86b57b8b23b);
+            
+        
+
+        circle_marker_bb84987c5b734a8ec319690bfe69673f.bindPopup(popup_5eb91be5cc9de0f48cee713b45a65d87)
+        ;
+
+        
+    
+</script>
+</html>

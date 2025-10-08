@@ -5,3 +5,6 @@ seaborn
 jupyter
 scikit-learn
 requests
+pytrends
+openpyxl
+folium

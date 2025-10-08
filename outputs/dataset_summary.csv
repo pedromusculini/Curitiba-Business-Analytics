@@ -1,0 +1,6 @@
+dataset,rows,columns
+main,3,10
+country,1,4
+indicator_meta,3,4
+trends,6,3
+ibge,6,2

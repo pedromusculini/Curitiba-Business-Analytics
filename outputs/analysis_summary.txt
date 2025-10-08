@@ -1,0 +1,20 @@
+
+Curitiba Business Analytics Summary
+===================================
+
+Data Overview:
+- Main Data: 3 rows, 10 columns
+- Country Metadata: 1 rows
+- Indicator Metadata: 3 rows
+- Google Trends: 6 rows
+- IBGE Data: 6 rows
+
+Key Findings:
+- Indicators analyzed: 3
+- Years covered: 2010 - 2015
+- Correlation analysis completed.
+- YoY growth calculated.
+- Normalization applied.
+- Regression model: Trained
+
+Charts exported to: ..\outputs
